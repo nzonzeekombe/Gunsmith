@@ -1,0 +1,6 @@
+{
+  "name": "[SHOP NAME] — In-Store Pickup Firearms",
+  "description": "Licensed in-store pickup only firearms catalog featuring handguns, rifles, and shotguns. No firearm shipping. 21+ age gate, product page compliance notices, and mandatory checkout acknowledgement.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
